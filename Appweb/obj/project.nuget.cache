@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "OTANNPV0Jjw=",
+  "success": true,
+  "projectFilePath": "/home/rusok/Descargas/aspnet-mysql-docker/Appweb/Appweb.csproj",
+  "expectedPackageFiles": [
+    "/home/rusok/.nuget/packages/microsoft.aspnetcore.openapi/10.0.16/microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
+    "/home/rusok/.nuget/packages/microsoft.openapi/2.13.0/microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}
