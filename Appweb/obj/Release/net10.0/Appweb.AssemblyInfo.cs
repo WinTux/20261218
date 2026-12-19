@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Appweb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+980e475f4c4981da94e1a867a8f02bbffb573dee")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36e7143b844b1b4dd799faa39d3e409cfe13251a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Appweb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Appweb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
