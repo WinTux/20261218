@@ -1,11 +1,30 @@
 {
   "version": 2,
-  "dgSpecHash": "OTANNPV0Jjw=",
+  "dgSpecHash": "+htfZKo4MuY=",
   "success": true,
   "projectFilePath": "/home/rusok/Descargas/aspnet-mysql-docker/Appweb/Appweb.csproj",
   "expectedPackageFiles": [
     "/home/rusok/.nuget/packages/microsoft.aspnetcore.openapi/10.0.16/microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
-    "/home/rusok/.nuget/packages/microsoft.openapi/2.13.0/microsoft.openapi.2.13.0.nupkg.sha512"
+    "/home/rusok/.nuget/packages/microsoft.entityframeworkcore/9.0.0/microsoft.entityframeworkcore.9.0.0.nupkg.sha512",
+    "/home/rusok/.nuget/packages/microsoft.entityframeworkcore.abstractions/9.0.0/microsoft.entityframeworkcore.abstractions.9.0.0.nupkg.sha512",
+    "/home/rusok/.nuget/packages/microsoft.entityframeworkcore.analyzers/9.0.0/microsoft.entityframeworkcore.analyzers.9.0.0.nupkg.sha512",
+    "/home/rusok/.nuget/packages/microsoft.entityframeworkcore.relational/9.0.0/microsoft.entityframeworkcore.relational.9.0.0.nupkg.sha512",
+    "/home/rusok/.nuget/packages/microsoft.openapi/2.13.0/microsoft.openapi.2.13.0.nupkg.sha512",
+    "/home/rusok/.nuget/packages/mysqlconnector/2.4.0/mysqlconnector.2.4.0.nupkg.sha512",
+    "/home/rusok/.nuget/packages/pomelo.entityframeworkcore.mysql/9.0.0/pomelo.entityframeworkcore.mysql.9.0.0.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "El paquete \"MySqlConnector\" 2.4.0 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-473q-m89c-ghf8",
+      "projectPath": "/home/rusok/Descargas/aspnet-mysql-docker/Appweb/Appweb.csproj",
+      "warningLevel": 1,
+      "filePath": "/home/rusok/Descargas/aspnet-mysql-docker/Appweb/Appweb.csproj",
+      "libraryId": "MySqlConnector",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }
