@@ -3,7 +3,11 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
-
+builder.Services.AddContext<AppDbContext>(options =>
+    options.UseMySql(builder.Configuration.GetConnectionString("Default"), 
+    ServerVersion.AutoDetect(builder.Configuration.GetConnectionString("Default"))
+    ));
+builder.Services.AddControllers();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
@@ -32,6 +36,11 @@ app.MapGet("/weatherforecast", () =>
     return forecast;
 })
 .WithName("GetWeatherForecast");
+
+app.MapGet("/health", () =>
+{
+    return Results.Ok(new { status = "OK" });
+});
 
 app.Run();
 
