@@ -1,0 +1,9 @@
+/home/rusok/Descargas/aspnet-mysql-docker/Appweb/obj/Release/net10.0/Appweb.csproj.AssemblyReference.cache
+/home/rusok/Descargas/aspnet-mysql-docker/Appweb/obj/Release/net10.0/rpswa.dswa.cache.json
+/home/rusok/Descargas/aspnet-mysql-docker/Appweb/obj/Release/net10.0/Appweb.GeneratedMSBuildEditorConfig.editorconfig
+/home/rusok/Descargas/aspnet-mysql-docker/Appweb/obj/Release/net10.0/Appweb.AssemblyInfoInputs.cache
+/home/rusok/Descargas/aspnet-mysql-docker/Appweb/obj/Release/net10.0/Appweb.AssemblyInfo.cs
+/home/rusok/Descargas/aspnet-mysql-docker/Appweb/obj/Release/net10.0/Appweb.csproj.CoreCompileInputs.cache
+/home/rusok/Descargas/aspnet-mysql-docker/Appweb/obj/Release/net10.0/Appweb.MvcApplicationPartsAssemblyInfo.cs
+/home/rusok/Descargas/aspnet-mysql-docker/Appweb/obj/Release/net10.0/Appweb.MvcApplicationPartsAssemblyInfo.cache
+/home/rusok/Descargas/aspnet-mysql-docker/Appweb/obj/Release/net10.0/Appweb.sourcelink.json
