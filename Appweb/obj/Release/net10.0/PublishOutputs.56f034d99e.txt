@@ -1,0 +1,14 @@
+/home/rusok/Descargas/publish/Appweb
+/home/rusok/Descargas/publish/appsettings.Development.json
+/home/rusok/Descargas/publish/appsettings.json
+/home/rusok/Descargas/publish/Appweb.dll
+/home/rusok/Descargas/publish/Appweb.deps.json
+/home/rusok/Descargas/publish/Appweb.runtimeconfig.json
+/home/rusok/Descargas/publish/Appweb.pdb
+/home/rusok/Descargas/publish/Microsoft.AspNetCore.OpenApi.dll
+/home/rusok/Descargas/publish/Microsoft.EntityFrameworkCore.dll
+/home/rusok/Descargas/publish/Microsoft.EntityFrameworkCore.Abstractions.dll
+/home/rusok/Descargas/publish/Microsoft.EntityFrameworkCore.Relational.dll
+/home/rusok/Descargas/publish/Microsoft.OpenApi.dll
+/home/rusok/Descargas/publish/MySqlConnector.dll
+/home/rusok/Descargas/publish/Pomelo.EntityFrameworkCore.MySql.dll
